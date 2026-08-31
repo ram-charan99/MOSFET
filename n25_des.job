@@ -1,0 +1,64 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gjob                       ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gjob is running on host 'cdsl19.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/gjob'
+Command line options '-verbose -nice 19 --max_threads 4 -job 25 -swb_pid 1928450 -gsub_pid 1960076 -gsub_host cdsl19.cdsl.iitbbs.ac.in -gsub_port 46369 /home/cdsllab/Desktop/25ec01028/MOSFET'
+Current directory '/home/cdsllab/Desktop/25ec01028/MOSFET'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/Desktop/25ec01028
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:2
+
+Project '/home/cdsllab/Desktop/25ec01028/MOSFET'
+INITIALIZING PREPROCESSOR:
+Application mode : traditional
+Loading project tree '/home/cdsllab/Desktop/25ec01028/MOSFET/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/Desktop/25ec01028/MOSFET/gexec.cmd"'
+Loading project variables '/home/cdsllab/Desktop/25ec01028/MOSFET/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd for node 25
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp25_des.cmd
+The node '25' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par for node 25
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp25_des.par
+The node '25' has dependencies to the node(s) '1'
+Start Simulation section
+17:49:42 Aug 31 2026     job 25 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp25_des.cmd"
+17:50:27 Aug 31 2026 +++ job 25 <sdevice> done: exit(0)
+End Simulation section
+Start Epilogue section
+17:50:27 Aug 31 2026 *** job 25 pre/post execution: eval " gjob::find_extracted_vars "/home/cdsllab/Desktop/25ec01028/MOSFET" n25_des.out 25 "
+End Epilogue section
+Job succeeded
+gjob exits with status 0

@@ -1,0 +1,94 @@
+16:04:11 Aug 24 2026 <MOSFET> submitted to the batch system
+16:04:11 Aug 24 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:04:20 Aug 24 2026 +++ job 1 <sde> done: exit(0)
+16:04:22 Aug 24 2026 <MOSFET> done (11 sec)
+16:09:48 Aug 24 2026 <MOSFET> submitted to the batch system
+16:09:49 Aug 24 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:09:53 Aug 24 2026 --- job 2 <sdevice> exited abnormally: exit()
+16:09:55 Aug 24 2026 <MOSFET> failed
+16:11:30 Aug 24 2026 <MOSFET> submitted to the batch system
+16:11:31 Aug 24 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:11:32 Aug 24 2026 --- job 2 <sdevice> exited abnormally: exit()
+16:11:34 Aug 24 2026 <MOSFET> failed
+16:12:26 Aug 24 2026 <MOSFET> submitted to the batch system
+16:12:27 Aug 24 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:12:46 Aug 24 2026 +++ job 2 <sdevice> done: exit(0)
+16:12:48 Aug 24 2026 <MOSFET> done (22 sec)
+16:32:16 Aug 24 2026 <MOSFET> submitted to the batch system
+16:32:17 Aug 24 2026     job 3 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+16:32:51 Aug 24 2026 +++ job 3 <sdevice> done: exit(0)
+16:32:54 Aug 24 2026 <MOSFET> done (38 sec)
+16:56:34 Aug 24 2026 <MOSFET> submitted to the batch system
+16:56:36 Aug 24 2026 <MOSFET> done (2 sec)
+16:56:39 Aug 24 2026 <MOSFET> submitted to the batch system
+16:56:41 Aug 24 2026 <MOSFET> done (2 sec)
+16:58:06 Aug 24 2026 <MOSFET> submitted to the batch system
+16:58:09 Aug 24 2026     job 3 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp3_des.cmd"
+16:58:44 Aug 24 2026 +++ job 3 <sdevice> done: exit(0)
+16:58:45 Aug 24 2026     job 5 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp5_des.cmd"
+16:59:20 Aug 24 2026 +++ job 5 <sdevice> done: exit(0)
+16:59:21 Aug 24 2026     job 6 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp6_des.cmd"
+16:59:57 Aug 24 2026 +++ job 6 <sdevice> done: exit(0)
+16:59:58 Aug 24 2026     job 7 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp7_des.cmd"
+17:00:33 Aug 24 2026 +++ job 7 <sdevice> done: exit(0)
+17:00:34 Aug 24 2026     job 8 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp8_des.cmd"
+17:01:10 Aug 24 2026 +++ job 8 <sdevice> done: exit(0)
+17:01:11 Aug 24 2026     job 9 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp9_des.cmd"
+17:01:46 Aug 24 2026 +++ job 9 <sdevice> done: exit(0)
+17:01:48 Aug 24 2026 <MOSFET> done (222 sec)
+16:23:26 Aug 31 2026 <MOSFET> submitted to the batch system
+16:23:27 Aug 31 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:24:15 Aug 31 2026 +++ job 2 <sdevice> done: exit(0)
+16:24:17 Aug 31 2026 <MOSFET> done (51 sec)
+16:26:15 Aug 31 2026 <MOSFET> submitted to the batch system
+16:26:16 Aug 31 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:26:34 Aug 31 2026 +++ job 2 <sdevice> done: exit(0)
+16:26:36 Aug 31 2026 <MOSFET> done (21 sec)
+16:28:20 Aug 31 2026 <MOSFET> submitted to the batch system
+16:28:21 Aug 31 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:29:27 Aug 31 2026 <MOSFET> done (67 sec)
+16:29:38 Aug 31 2026 <MOSFET> submitted to the batch system
+16:29:39 Aug 31 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:30:20 Aug 31 2026 +++ job 1 <sde> done: exit(0)
+16:30:22 Aug 31 2026 <MOSFET> done (44 sec)
+16:30:34 Aug 31 2026 <MOSFET> submitted to the batch system
+16:30:35 Aug 31 2026     job 2 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp2_des.cmd"
+16:30:53 Aug 31 2026 +++ job 2 <sdevice> done: exit(0)
+16:30:56 Aug 31 2026 <MOSFET> done (22 sec)
+16:33:59 Aug 31 2026 <MOSFET> submitted to the batch system
+16:34:00 Aug 31 2026     job 3 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp3_des.cmd"
+16:34:36 Aug 31 2026 +++ job 3 <sdevice> done: exit(0)
+16:34:38 Aug 31 2026 <MOSFET> done (39 sec)
+16:39:24 Aug 31 2026 <MOSFET> submitted to the batch system
+16:39:24 Aug 31 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:39:35 Aug 31 2026 +++ job 1 <sde> done: exit(0)
+16:39:38 Aug 31 2026 <MOSFET> done (14 sec)
+16:39:45 Aug 31 2026 <MOSFET> submitted to the batch system
+16:39:46 Aug 31 2026     job 26 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp26_des.cmd"
+16:41:22 Aug 31 2026 +++ job 26 <sdevice> done: exit(0)
+16:41:24 Aug 31 2026 <MOSFET> done (99 sec)
+16:41:41 Aug 31 2026 <MOSFET> submitted to the batch system
+16:41:42 Aug 31 2026     job 28 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp28_des.cmd"
+16:45:18 Aug 31 2026 +++ job 28 <sdevice> done: exit(0)
+16:45:21 Aug 31 2026 <MOSFET> done (220 sec)
+16:46:24 Aug 31 2026 <MOSFET> submitted to the batch system
+16:46:25 Aug 31 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:51:23 Aug 31 2026 <MOSFET> done (299 sec)
+16:51:43 Aug 31 2026 <MOSFET> submitted to the batch system
+16:51:43 Aug 31 2026     job 1 <sde> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sde -l n1_dvs.cmd"
+16:51:50 Aug 31 2026 +++ job 1 <sde> done: exit(0)
+16:51:52 Aug 31 2026 <MOSFET> done (9 sec)
+16:52:02 Aug 31 2026 <MOSFET> submitted to the batch system
+16:52:03 Aug 31 2026     job 23 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp23_des.cmd"
+16:52:26 Aug 31 2026 +++ job 23 <sdevice> done: exit(0)
+16:52:28 Aug 31 2026 <MOSFET> done (26 sec)
+16:52:48 Aug 31 2026 <MOSFET> submitted to the batch system
+16:52:49 Aug 31 2026     job 25 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp25_des.cmd"
+16:53:37 Aug 31 2026 +++ job 25 <sdevice> done: exit(0)
+16:53:39 Aug 31 2026 <MOSFET> done (51 sec)
+17:49:40 Aug 31 2026 <MOSFET> submitted to the batch system
+17:49:41 Aug 31 2026     job 25 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp25_des.cmd"
+17:50:28 Aug 31 2026 +++ job 25 <sdevice> done: exit(0)
+17:50:29 Aug 31 2026     job 33 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp33_des.cmd"
+17:51:19 Aug 31 2026 +++ job 33 <sdevice> done: exit(0)
+17:51:21 Aug 31 2026 <MOSFET> done (101 sec)

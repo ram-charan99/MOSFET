@@ -1,0 +1,156 @@
+
+****************************************************************************
+***                       Sentaurus Workbench gsub                       ***
+***                          Version V-2023.12                           ***
+***                      (2.8515123, x86_64, Linux)                      ***
+***                                                                      ***
+***                Copyright (c) 1994-2023 Synopsys, Inc.                ***
+***                                                                      ***
+***  This software and the associated documentation are confidential     ***
+***  and proprietary to Synopsys, Inc.  Your use or disclosure of this   ***
+***  software is subject to the terms and conditions of a written        ***
+***  license agreement between you, or your company, and Synopsys, Inc.  ***
+****************************************************************************
+
+gsub is running on host 'cdsl19.cdsl.iitbbs.ac.in' by user 'cdsllab'
+Binary '/cad/synopsys/sentaurus/V-2023.12/tcad/current/linux64/bin/../lib/gsub0'
+Command line options '-verbose -swb_pid 1928450 -q local:default -e {25 + 33} /home/cdsllab/Desktop/25ec01028/MOSFET'
+Current directory '/home/cdsllab/Desktop/25ec01028'
+Project organization 'Traditional'
+Some relevant environment variables:
+	STROOT=/cad/synopsys/sentaurus/V-2023.12
+	STRELEASE=current
+	STROOT_LIB=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib
+	STDB=/home/cdsllab/Desktop/25ec01028
+	DATEX=/cad/synopsys/sentaurus/V-2023.12/tcad/current/lib/datexcodes.txt
+	DISPLAY=:2
+
+Starting swblm daemon...OK
+Project '/home/cdsllab/Desktop/25ec01028/MOSFET'
+Application mode : traditional
+17:49:40 Aug 31 2026 <MOSFET> submitted to the batch system
+Loading global queue configuration file '/cad/synopsys/sentaurus/V-2023.12/queues/gqueues.dat'...ok
+Loading project tree '/home/cdsllab/Desktop/25ec01028/MOSFET/gtree.dat'
+>>>>> Preprocessing the project to run in normal mode
+Loading jobs and dependence graph '"/home/cdsllab/Desktop/25ec01028/MOSFET/gexec.cmd"'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/Desktop/25ec01028/MOSFET/gtree.dat'
+Loading project variables '/home/cdsllab/Desktop/25ec01028/MOSFET/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sde_dvs.cmd
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice_des.cmd
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd for node 25
+'@tdr@' creates dependences with the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par for node 25
++++Node successfully preprocessed+++
+The node '25' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd for node 33
+'@tdr@' creates dependences with the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par for node 33
++++Node successfully preprocessed+++
+The node '33' has dependencies to the node(s) '1'
+Writing 'gexec.cmd'
+Loading jobs and dependence graph '"/home/cdsllab/Desktop/25ec01028/MOSFET/gexec.cmd"'
+>>>>>>>>>> job '25' status changed from 'done' to 'queued'
+>>>>>>>>>> job '33' status changed from 'none' to 'queued'
+-----------------------------------------------------------------
+queue "local:default" - 25 33
+-----------------------------------------------------------------
+>>>>>>>>>> Initializing back-end schedulers...
+>>>>>>>> Loaded Schedulers are ... local
+local% initialize 'local' scheduler data
+>>>>> List of Active Schedulers : local
+<<<<<<<<<<
+>>>>>>>>>> job '25' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/Desktop/25ec01028/MOSFET/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/Desktop/25ec01028/MOSFET/gexec.cmd"'
+Loading project variables '/home/cdsllab/Desktop/25ec01028/MOSFET/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd for node 25
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp25_des.cmd
+The node '25' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par for node 25
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp25_des.par
+The node '25' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/Desktop/25ec01028/MOSFET/n25_des.job
+local% submit job 25 for local execution
+>>>>>>>>>> job '25' status changed from 'ready' to 'pending'
+>>>>>>>>>> job '33' status changed from 'queued' to 'ready'
+INITIALIZING PREPROCESSOR:
+Loading project tree '/home/cdsllab/Desktop/25ec01028/MOSFET/gtree.dat'
+Loading jobs and dependence graph '"/home/cdsllab/Desktop/25ec01028/MOSFET/gexec.cmd"'
+Loading project variables '/home/cdsllab/Desktop/25ec01028/MOSFET/gvars.dat'
+--Get files to preprocess...
+--Create file handlers...
+--Read the toolflow...
+--Analyze tool-file dependencies...
+--Read all nodes to preprocess...
+--Group nodes into experiments...
+--Get all variables...
+--Get all parameters...
+PREPROCESSOR SUCCESSFULLY INITIALIZED.
+PREPROCESSING STEP 1:
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd
+Reading file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par
+PREPROCESSING STEP 2:
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/IDVGS_des.cmd for node 33
+'@tdr@' creates dependences with the node(s) '1'
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp33_des.cmd
+The node '33' has dependencies to the node(s) '1'
+---------------------------------------
+Preprocessing file /home/cdsllab/Desktop/25ec01028/MOSFET/sdevice.par for node 33
++++Preprocessing results written to /home/cdsllab/Desktop/25ec01028/MOSFET/pp33_des.par
+The node '33' has dependencies to the node(s) '1'
+>>>>>>>>>> os_rm /home/cdsllab/Desktop/25ec01028/MOSFET/n33_des.job
+local% submit job 33 for local execution
+>>>>>>>>>> job '33' status changed from 'ready' to 'pending'
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 25 -swb_pid 1928450 -gsub_pid 1960076 -gsub_host cdsl19.cdsl.iitbbs.ac.in -gsub_port 46369  "/home/cdsllab/Desktop/25ec01028/MOSFET"
+>>>>>>>>>> job '25' status changed from 'pending' to 'running'
+17:49:41 Aug 31 2026     job 25 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice pp25_des.cmd"
+>>>>>>>>>> job '25' status changed from 'running' to 'done'
+17:50:28 Aug 31 2026 +++ job 25 <sdevice> done: exit(0)
+local% exec /cad/synopsys/sentaurus/V-2023.12/bin/gjob -verbose -nice 19 --max_threads 4  -job 33 -swb_pid 1928450 -gsub_pid 1960076 -gsub_host cdsl19.cdsl.iitbbs.ac.in -gsub_port 46369  "/home/cdsllab/Desktop/25ec01028/MOSFET"
+>>>>>>>>>> job '33' status changed from 'pending' to 'running'
+17:50:29 Aug 31 2026     job 33 <sdevice> started on host 'cdsl19.cdsl.iitbbs.ac.in': "sdevice --max_threads 4  pp33_des.cmd"
+>>>>>>>>>> job '33' status changed from 'running' to 'done'
+17:51:19 Aug 31 2026 +++ job 33 <sdevice> done: exit(0)
+
+SCHEDULING REPORT
++++ done     : 25 33
+
+17:51:21 Aug 31 2026 <MOSFET> done (101 sec)
+>>>>>> Writing to status file 101
+gsub exits with status 0

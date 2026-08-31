@@ -1,0 +1,33 @@
+# Copyright (C) 1994-2023 Synopsys Inc.
+# swbtree vcurrent, saved by gsub0
+
+# --- simulation flow
+sde sde "" {}
+sdevice sdevice "" {}
+sdevice F "1" {1 2 3} R
+IDVGS sdevice "" {}
+IDVGS G "1" {1} V
+IDVGS vds "0.05" {0.05 0.4} R
+# --- variables
+# --- scenarios and parameter specs
+scenario default F ""
+scenario default G ""
+scenario default vds ""
+# --- simulation tree
+0 1 0 {} {default} 0
+1 12 1 {} {default} 0
+2 2 12 {1} {default} 0
+3 4 2 {} {default} 0
+4 29 4 {1} {default} 0
+5 3 29 {0.05} {default} 0
+5 32 29 {0.4} {default} 0
+2 23 12 {2} {default} 0
+3 24 23 {} {default} 0
+4 30 24 {1} {default} 0
+5 25 30 {0.05} {default} 0
+5 33 30 {0.4} {default} 0
+2 26 12 {3} {default} 0
+3 27 26 {} {default} 0
+4 31 27 {1} {default} 0
+5 28 31 {0.05} {default} 0
+5 34 31 {0.4} {default} 0
